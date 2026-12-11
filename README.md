@@ -5,7 +5,7 @@ read-only map. It shows locations, network devices, physical hardware,
 virtual machines, applications, and the relationships between them.
 
 Try the hosted version at
-[jackcuthbert.github.io/rackmap](https://jackcuthbert.github.io/rackmap/).
+[rackmap.jackcuthbert.dev](https://rackmap.jackcuthbert.dev/).
 It opens with a complete sample configuration that you can edit or replace in
 the browser.
 
